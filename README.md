@@ -1,26 +1,26 @@
-# Dhaval Zala | Developer Portfolio
+# Dhaval Zala — Developer Portfolio
 
-My personal developer portfolio, built with HTML, CSS and JavaScript.
+[View the live portfolio](https://dhavalll18.github.io/portfolio.dev/)
 
-## Featured GitHub projects
+A responsive, static portfolio for Dhaval Zala, a Computer Engineering student focused on AI, GenAI and Python development. Includes two real deployed projects, their actual screenshots, technical skills, experience, education, contact links and a printable public résumé.
 
-- [NexGenSupport AI](https://github.com/Dhavalll18/NexGenSupport-AI) — document-based support assistant. [Live public demo](https://nexgensupport-ai.vercel.app/)
-- [NexGenCV AI](https://github.com/Dhavalll18/NexGenCV-AI) — resume analysis and reporting. [Live app](https://nexgencv-ai.vercel.app/)
+## Run locally
 
-## Local preview
-
-Clone this repository and open `index.html` in a browser, or run:
-
-```bash
+```sh
 python -m http.server 8000
 ```
 
-Open http://localhost:8000.
+Visit http://localhost:8000. No dependencies or API keys are required. GitHub Pages serves the static files from the main branch.
 
-## Files
+## Design and accessibility
 
-- `index.html` — page structure.
-- `styles.css` — styling and responsive layout.
-- `script.js` — interactions.
+- Mobile-first responsive layout, keyboard-accessible mobile navigation and visible focus indicators.
+- Persisted light/dark preference, reduced-motion support and native expandable project descriptions.
+- Real project screenshots and supplied portrait, locally hosted.
+- Resume page supports printing to PDF. The public profile intentionally excludes phone and street address.
 
-[GitHub profile](https://github.com/Dhavalll18)
+## Links
+
+- [NexGenSupport AI](https://github.com/Dhavalll18/NexGenSupport-AI)
+- [NexGenCV AI](https://github.com/Dhavalll18/NexGenCV-AI)
+- [LinkedIn](https://www.linkedin.com/in/zaladhaval)

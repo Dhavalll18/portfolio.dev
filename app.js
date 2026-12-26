@@ -1,0 +1,7 @@
+const root=document.documentElement,theme=document.getElementById('theme'),menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+function syncTheme(){const dark=root.dataset.theme==='dark';theme?.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme');document.querySelector('meta[name="theme-color"]')?.setAttribute('content',dark?'#101813':'#f4f6f2');}
+syncTheme();
+theme?.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('dz-theme',root.dataset.theme)}catch{}syncTheme()});
+function closeMenu(){links?.classList.remove('open');menu?.setAttribute('aria-expanded','false');menu?.setAttribute('aria-label','Open navigation')}
+menu?.addEventListener('click',()=>{const opened=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(opened));menu.setAttribute('aria-label',opened?'Close navigation':'Open navigation')});links?.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+document.getElementById('copy')?.addEventListener('click',async()=>{const email=document.getElementById('email').textContent.trim(),status=document.getElementById('copy-status');try{await navigator.clipboard.writeText(email);status.textContent='Email copied.'}catch{status.textContent='Select and copy the email address above.'}});
