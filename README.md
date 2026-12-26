@@ -2,7 +2,7 @@
 
 [Live portfolio](https://dhavalll18.github.io/portfolio.dev/)
 
-Responsive, static developer portfolio with a cinematic dark/light interface, authentic portrait, interactive project case studies, real screenshots, architecture flows, technical toolkit, experience, education and printable résumé.
+Responsive, static developer portfolio with a liquid-glass dark/light interface, AI-assisted studio portrait based on Dhaval’s own photo, interactive project case studies, real screenshots, architecture flows, technical toolkit, experience, education and printable résumé.
 
 ## Run locally
 
@@ -14,6 +14,7 @@ Open http://localhost:8000. No build step or API key is needed.
 
 ## Interaction
 
+- Optical glass surfaces, pill navigation, responsive studio-portrait hero and lightweight WebP image.
 - Keyboard-accessible project tabs, including arrow-key navigation.
 - Quick navigation via Ctrl/Cmd + K; searchable list of sections and links.
 - Persisted theme preference, responsive navigation, visible focus states, reduced-motion handling.
@@ -29,3 +30,4 @@ Public profile deliberately omits the phone and street address; professional ema
 
 - [NexGenSupport AI](https://github.com/Dhavalll18/NexGenSupport-AI)
 - [NexGenCV AI](https://github.com/Dhavalll18/NexGenCV-AI)
+
