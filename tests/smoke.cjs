@@ -5,7 +5,7 @@ for(const width of [360,390,768,1366]){
 const page=await browser.newPage({viewport:{width,height:900}});const errs=[];page.on('pageerror',e=>errs.push(e.message));
 await page.goto('http://127.0.0.1:8000/');assert.equal(await page.title(),'Dhaval Zala — AI & Python Developer');
 assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
-assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Overflow on '+width);
+assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Overflow on '+width+' '+JSON.stringify(await page.evaluate(()=>[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1).slice(0,12).map(e=>[e.tagName,e.className,e.getBoundingClientRect().right]))));
 await page.locator('#theme').click();assert.equal(await page.locator('html').getAttribute('data-theme'),'light');await page.reload();assert.equal(await page.locator('html').getAttribute('data-theme'),'light');await page.locator('#theme').click();
 if(width<=720){await page.locator('#menu').click();assert.equal(await page.locator('#menu').getAttribute('aria-expanded'),'true');await page.locator('#navlinks a').first().click();assert.equal(await page.locator('#menu').getAttribute('aria-expanded'),'false')}
 await page.locator('#support-panel img').scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.querySelector('#support-panel img').naturalWidth>0);

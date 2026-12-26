@@ -6,3 +6,6 @@
 @media(max-width:375px){.hero h1{font-size:82px}.eyebrow{font-size:9px}.hero-actions .btn{padding:11px 14px}.stack-grid{grid-template-columns:1fr}.case-actions .btn{padding:10px 12px}.project-switch button small{font-size:9px}.portrait-top{font-size:9px}.hero-art{padding-inline:0}.hero-metrics strong{font-size:25px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 @media(max-width:720px){.flow{display:flex;flex-direction:column;align-items:stretch;gap:4px;margin-top:17px}.flow b{display:block!important;transform:rotate(90deg);line-height:1;text-align:center}.flow div{flex:auto;padding:8px}.flow div:last-child{grid-column:auto}}
+/* Decorative hero orbits stay inside the viewport; content remains responsive. */
+.hero{overflow:clip}.hero-copy,.hero-art,.case-copy,.case-preview,.about-primary,.mini-card,.stack-card,.journey-group{min-width:0}
+@media(max-width:720px){.hero-art{overflow:clip}.orbit{transform:none}.hero h1{overflow-wrap:normal}.project-switch button{min-width:0}.case-copy .case-actions{gap:8px}.case-copy .btn{padding-inline:12px}.contact-card{min-width:0}}
