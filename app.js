@@ -124,7 +124,14 @@ document.addEventListener('keydown',e=>{
     e.preventDefault();
     dialog.open ? dialog.close() : openCommand();
   }
-  if(e.key==='Escape') closeMenu();
+  if(e.key==='Escape') {
+    if(dialog.open || previewDialog.open) {
+      e.preventDefault();
+      if(previewDialog.open) previewDialog.close();
+      else dialog.close();
+    }
+    closeMenu();
+  }
 });
 
 document.getElementById('copy').addEventListener('click',async()=>{
