@@ -1,8 +1,8 @@
 # Dhaval Zala — Developer Portfolio
 
-[View the live portfolio](https://dhavalll18.github.io/portfolio.dev/)
+[Live portfolio](https://dhavalll18.github.io/portfolio.dev/)
 
-A responsive, static portfolio for Dhaval Zala, a Computer Engineering student focused on AI, GenAI and Python development. Includes two real deployed projects, their actual screenshots, technical skills, experience, education, contact links and a printable public résumé.
+Responsive, static developer portfolio with a cinematic dark/light interface, authentic portrait, interactive project case studies, real screenshots, architecture flows, technical toolkit, experience, education and printable résumé.
 
 ## Run locally
 
@@ -10,17 +10,22 @@ A responsive, static portfolio for Dhaval Zala, a Computer Engineering student f
 python -m http.server 8000
 ```
 
-Visit http://localhost:8000. No dependencies or API keys are required. GitHub Pages serves the static files from the main branch.
+Open http://localhost:8000. No build step or API key is needed.
 
-## Design and accessibility
+## Interaction
 
-- Mobile-first responsive layout, keyboard-accessible mobile navigation and visible focus indicators.
-- Persisted light/dark preference, reduced-motion support and native expandable project descriptions.
-- Real project screenshots and supplied portrait, locally hosted.
-- Resume page supports printing to PDF. The public profile intentionally excludes phone and street address.
+- Keyboard-accessible project tabs, including arrow-key navigation.
+- Quick navigation via Ctrl/Cmd + K; searchable list of sections and links.
+- Persisted theme preference, responsive navigation, visible focus states, reduced-motion handling.
+- Real project screens and public demo links. The support public demo uses fictional data and keyword retrieval; authenticated workspace has Gemini RAG functionality.
 
-## Links
+## Tests
+
+GitHub Actions executes browser checks at 360, 390, 768 and 1366 pixels for theme persistence, navigation, project tabs, detail expansion, keyboard actions, image loading, horizontal overflow and the résumé link.
+
+Public profile deliberately omits the phone and street address; professional email is included.
+
+## Projects
 
 - [NexGenSupport AI](https://github.com/Dhavalll18/NexGenSupport-AI)
 - [NexGenCV AI](https://github.com/Dhavalll18/NexGenCV-AI)
-- [LinkedIn](https://www.linkedin.com/in/zaladhaval)
