@@ -12,3 +12,6 @@
 /* Keep the animated focus chip away from the portrait's name and caption. */
 .focus-card{bottom:22%}
 @media(max-width:720px){.focus-card{bottom:24%;left:9px}}
+/* Arrows are decorative and cannot cover the details control. */
+.flow b{pointer-events:none}
+@media(max-width:720px){.flow b{width:19px;height:19px;flex:0 0 19px;align-self:center;display:grid!important;place-items:center;transform:rotate(90deg)}}
