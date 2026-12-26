@@ -9,3 +9,6 @@
 /* Decorative hero orbits stay inside the viewport; content remains responsive. */
 .hero{overflow:clip}.hero-copy,.hero-art,.case-copy,.case-preview,.about-primary,.mini-card,.stack-card,.journey-group{min-width:0}
 @media(max-width:720px){.hero-art{overflow:clip}.orbit{transform:none}.hero h1{overflow-wrap:normal}.project-switch button{min-width:0}.case-copy .case-actions{gap:8px}.case-copy .btn{padding-inline:12px}.contact-card{min-width:0}}
+/* Keep the animated focus chip away from the portrait's name and caption. */
+.focus-card{bottom:22%}
+@media(max-width:720px){.focus-card{bottom:24%;left:9px}}
