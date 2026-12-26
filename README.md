@@ -1,4 +1,4 @@
-# Dhavalkumar Zala | Developer Portfolio
+# Dhaval Zala | Developer Portfolio
 
 My personal developer portfolio, built with HTML, CSS and JavaScript.
 
@@ -6,7 +6,6 @@ My personal developer portfolio, built with HTML, CSS and JavaScript.
 
 - [NexGenSupport AI](https://github.com/Dhavalll18/NexGenSupport-AI) — document-based support assistant.
 - [NexGenCV AI](https://github.com/Dhavalll18/NexGenCV-AI) — resume analysis and reporting.
-- [PetCare System](https://github.com/Dhavalll18/petcare-system) — MERN full-stack pet management.
 
 ## Local preview
 
