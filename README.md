@@ -2,7 +2,7 @@
 
 [Live portfolio](https://dhavalll18.github.io/portfolio.dev/)
 
-Responsive, static developer portfolio with a liquid-glass dark/light interface, AI-assisted studio portrait based on Dhaval’s own photo, interactive project case studies, real screenshots, architecture flows, technical toolkit, experience, education and printable résumé.
+An original editorial developer portfolio with a cinematic cutout portrait, selective Liquid Glass controls, dark/light themes, real project screenshots and interactive engineering case studies.
 
 ## Run locally
 
@@ -14,20 +14,19 @@ Open http://localhost:8000. No build step or API key is needed.
 
 ## Interaction
 
-- Optical glass surfaces, pill navigation, responsive studio-portrait hero and lightweight WebP image.
-- Keyboard-accessible project tabs, including arrow-key navigation.
-- Quick navigation via Ctrl/Cmd + K; searchable list of sections and links.
-- Persisted theme preference, responsive navigation, visible focus states, reduced-motion handling.
-- Real project screens and public demo links. The support public demo uses fictional data and keyword retrieval; authenticated workspace has Gemini RAG functionality.
+- Responsive navigation and persistent theme preference.
+- Both real deployed AI projects remain visible, with expandable architecture details and accessible screenshot lightboxes.
+- Quick navigation with Ctrl/Cmd + K, live filtering, arrow-down and Enter shortcuts.
+- Accessible focus, native dialogs, reduced-motion support, progressive scroll reveal, and clipboard email action.
+- The public support demo uses fictional data and keyword retrieval; the authenticated workspace offers Gemini RAG.
 
 ## Tests
 
-GitHub Actions executes browser checks at 360, 390, 768 and 1366 pixels for theme persistence, navigation, project tabs, detail expansion, keyboard actions, image loading, horizontal overflow and the résumé link.
+The GitHub Actions Playwright suite checks 320, 360, 390, 680, 768, 1024, 1366 and 1600 pixel widths, both themes, project screenshots, architecture details, modal interactions, quick navigation, overflow and résumé navigation.
 
-Public profile deliberately omits the phone and street address; professional email is included.
+The public profile omits phone and street address; the professional email is included. Studio portrait uses AI assistance based on Dhaval's photo.
 
 ## Projects
 
 - [NexGenSupport AI](https://github.com/Dhavalll18/NexGenSupport-AI)
 - [NexGenCV AI](https://github.com/Dhavalll18/NexGenCV-AI)
-
